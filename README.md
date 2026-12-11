@@ -56,6 +56,8 @@ It follows the Medallion Architecture, organizing data into Bronze, Silver, and 
 
 ## Project Results
 
+**Scope:** This batch ETL project reports approximately 1.59 million source records across 12 datasets and approximately 600,000 consolidated sales records. These are documented project figures, not independently verified benchmarks. The separate CDC Lakehouse project uses 850 synthetic orders.
+
 - Approximately **1.59 million source records** processed.
 - **12 CSV datasets** ingested.
 - Approximately **600,000 sales records** consolidated in the Silver layer.
@@ -127,6 +129,8 @@ O projeto utiliza a arquitetura Medallion, dividida nas camadas Bronze, Silver e
 
 ## Resultados do Projeto
 
+**Escopo:** Este projeto ETL em lote relata aproximadamente 1,59 milhão de registros de origem em 12 conjuntos de dados e 600 mil registros de vendas consolidados. São números documentados no projeto, não benchmarks verificados independentemente. O projeto Lakehouse com CDC utiliza 850 pedidos sintéticos.
+
 - Processamento de aproximadamente **1,59 milhão de registros** na origem.
 - Ingestão de **12 arquivos CSV**.
 - Consolidação de aproximadamente **600 mil registros de vendas** na camada Silver.
@@ -152,6 +156,6 @@ O projeto foi desenvolvido no Databricks e requer um workspace compatível com A
 Computer Science Graduate | Data Engineering Postgraduate Student
 
 - LinkedIn: https://linkedin.com/in/felipemoj
-- GitHub: https://github.com/FelipeJunior20
+- GitHub: https://github.com/felipemoj
 
 Academic project developed at Instituto Infnet.
